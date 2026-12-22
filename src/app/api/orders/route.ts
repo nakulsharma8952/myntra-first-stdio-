@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { readDb, updateDb } from '@/lib/db';
 import type { Order, OrderItem } from '@/lib/types';
 
-export const dynamic = 'force-dynamic';
+
 
 const checkoutSchema = z.object({
   customerName: z.string().trim().min(2, 'Please enter your name').max(60),

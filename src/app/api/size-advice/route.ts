@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { readDb } from '@/lib/db';
 import { calculateSizeAdvice } from '@/lib/sizeAdvisor';
 
-export const dynamic = 'force-dynamic';
+
 
 const adviceSchema = z.object({
   heightCm: z.number().min(130).max(220),

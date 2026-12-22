@@ -6,7 +6,7 @@ import type { Product } from '@/lib/types';
 import { formatINR, getOutfitMatchScore } from '@/lib/utils';
 import { GarmentArt } from '@/components/GarmentArt';
 
-export const dynamic = 'force-dynamic';
+
 
 type PageProps = {
   params: Promise<{ id: string }>;

@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { readDb, updateDb } from '@/lib/db';
 import type { FitFeedback } from '@/lib/types';
 
-export const dynamic = 'force-dynamic';
+
 
 const feedbackSchema = z.object({
   orderId: z.string().min(1),

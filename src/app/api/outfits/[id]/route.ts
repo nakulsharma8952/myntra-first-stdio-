@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { readDb, updateDb } from '@/lib/db';
 
-export const dynamic = 'force-dynamic';
+
 
 type RouteContext = {
   params: Promise<{ id: string }>;

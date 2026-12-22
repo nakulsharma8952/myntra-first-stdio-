@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { readDb, updateDb } from '@/lib/db';
 import type { Outfit, Product } from '@/lib/types';
 
-export const dynamic = 'force-dynamic';
+
 
 const createOutfitSchema = z.object({
   name: z.string().trim().min(2, 'Outfit name must be at least 2 characters').max(60),

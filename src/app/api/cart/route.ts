@@ -3,7 +3,7 @@ import { z } from 'zod';
 import { readDb, updateDb } from '@/lib/db';
 import type { Product } from '@/lib/types';
 
-export const dynamic = 'force-dynamic';
+
 
 const addToCartSchema = z.object({
   productId: z.string().min(1),

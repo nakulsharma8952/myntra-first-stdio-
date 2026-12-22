@@ -12,6 +12,8 @@ type PageProps = {
   params: Promise<{ id: string }>;
 };
 
+export const instant = false;
+
 export default async function SharedOutfitPage({ params }: PageProps) {
   const { id } = await params;
   const db = await readDb();
